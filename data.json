@@ -1,0 +1,45 @@
+[
+    {
+        "nome": "C#",
+        "ano": 2000,
+        "descricao": "Desenvolvida pela Microsoft, C# (C Sharp) é uma linguagem moderna, orientada a objetos e usada principalmente com o framework .NET. É amplamente utilizada para criar aplicações Windows, serviços web e desenvolvimento de jogos com a engine Unity.",
+        "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+    },
+    {
+        "nome": "C++",
+        "ano": 1985,
+        "descricao": "Uma extensão da linguagem C, C++ é uma linguagem de programação de propósito geral com recursos de programação de baixo e alto nível. É amplamente utilizada em softwares que exigem alto desempenho, como jogos, sistemas operacionais e aplicações financeiras.",
+        "link": "https://isocpp.org/get-started"
+    },
+    {
+        "nome": "Java",
+        "ano": 1995,
+        "descricao": "Java é uma linguagem de programação orientada a objetos, popular para desenvolvimento de aplicações corporativas, aplicativos Android e sistemas de grande escala. É conhecida por sua portabilidade, rodando em qualquer máquina que tenha a JVM (Java Virtual Machine).",
+        "link": "https://docs.oracle.com/en/java/"
+    },
+    {
+        "nome": "JavaScript",
+        "ano": 1995,
+        "descricao": "É uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Permite a criação de páginas web interativas e é parte essencial das aplicações web",
+        "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+    },
+    {
+        "nome": "Lua",
+        "ano": 1993,
+        "descricao": "Lua criada pela PUC-Rio é conhecida por sua simplicidade, flexibilidade e portabilidade, sendo usada em diversas áreas, como desenvolvimento de jogos (ex: Roblox, World of Warcraft), sistemas embarcados e scripts para softwares de automação e gráficos (ex: Photoshop, Adobe Lightroom).",
+        "link": "https://www.lua.org/manual/5.1/pt/manual.html"
+    },
+    {
+        "nome": "PHP",
+        "ano": 1995,
+        "descricao": "PHP é uma linguagem de script do lado do servidor muito popular para o desenvolvimento web. É a base de muitos sistemas de gerenciamento de conteúdo (CMS) como WordPress, e é conhecida por sua facilidade de integração com bancos de dados.",
+        "link": "https://www.php.net/manual/pt_BR/"
+    },
+    {
+        "nome": "Python",
+        "ano": 1991,
+        "descricao": "O Python é uma linguagem de programação amplamente usada em aplicações da Web, desenvolvimento de software, ciência de dados e machine learning (ML).",
+        "link": "https://docs.python.org/pt-br/3.14/"
+    }
+    
+]

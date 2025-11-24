@@ -1,0 +1,84 @@
+<!-- html:5 Estrutura básica
+    link:css: link de comunicação do css
+    Alt+Z(Word Wrap): Quebra de linha. Tabém acessível no menu View
+    Ctrl+Shift+E: Explorer
+    Shift+Alt+F: Identação
+    Ctrl+;:Comentar 
+    Ctrl+Tab ou Ctrl+PageUp/Down: Navegar entre as guias
+
+    >>Linguagem Estrutural/Marcação
+    >>Extensão Live Server(Nos exime do refresh)
+    >>Extensão Gemini Code Assist
+    >>Auto Save: Para ativar basta ir no menu File
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!--Cabeçalho-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>(K)nowledge (B)ase</title>
+
+    <!--link:css-->
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+
+<!--Corpo-->
+
+<body>
+    <header>
+        <h1>KB.</h1>
+        <div>
+            <input type="text" id="campo-busca" placeholder="Pesquise uma linguagem de programação..." />
+            <button id="botao-busca" onclick="buscarDados()">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="card-container">
+            <!-- 
+            div(apenas uma caixa) ou article?
+            A semântica do site pede o article nesse caso,
+            isso vai melhorar o SEO do nosso site
+             -->
+            <!-- <article class="card">
+                <h2>JavaScript</h2>
+                <p>1995</p>
+                <p>Linguagem de programação de alto nível, interpretada, com tipagem dinâmica fraca e multiparadigma.É uma das principais tecnologias da World Wide Web, juntamente com HTML e CSS. Permite a criação de                  páginas web interativas e é parte essencial das aplicações web.
+                </p>
+                <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript">Saiba mais</a>
+            </article> -->
+
+           
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li>
+                <a href="https://github.com/AmandaChristina" target="_blank">GitHub</a>
+            </li>
+
+            <li>
+                <a href="https://amunich.itch.io/" target="_blank">Itch.io</a>
+            </li>
+        </ul>
+
+        <ul>
+            <li>Aprender</li>
+            <li>Na Alura</li>
+            <li>Com IA</li>
+        </ul>
+    </footer>
+    
+    <!-- script:src -->
+<script src="script.js"></script>
+</body>
+
+</html>
